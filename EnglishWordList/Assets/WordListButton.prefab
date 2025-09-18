@@ -591,7 +591,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2690056445997364416}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: ButtonEvent, Assembly-CSharp
+        m_MethodName: OnCreateList
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &8390790514257778595
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -604,3 +616,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26894a61d1eb1684490dedb457b2286a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  CreatedDate: {fileID: 4915717346978984313}
